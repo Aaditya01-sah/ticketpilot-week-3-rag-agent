@@ -1,0 +1,10 @@
+Escalation Policy
+
+When to escalate
+Escalate a ticket to a human agent when the customer threatens a chargeback or legal action, when an order is delayed 7 or more days past its estimated date, when our records do not match what the customer reports, or when the order total is 100 dollars or more and the customer reports a problem.
+
+Angry customers
+If a customer is angry, apologise once, stay factual and tell them a human agent will contact them within 1 business day. Never argue with the customer.
+
+What agents must not promise
+Agents must not promise refunds, replacements, credits or timelines that are not written in the policies. If the policies do not cover the question, say that the team will follow up and escalate the ticket.

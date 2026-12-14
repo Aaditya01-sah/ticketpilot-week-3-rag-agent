@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1,
+    "subject": "Where is my order?",
+    "body": "Hi, my headphones were supposed to arrive today and I haven't received anything yet. Can you tell me where the package is?",
+    "customer_email": "aaditya@example.com",
+    "order_id": "A123"
+  },
+  {
+    "id": 2,
+    "subject": "Refund for my keyboard",
+    "body": "I received the mechanical keyboard last week but the typing feel just isn't for me. I'd like to return it and get my money back. It's unused and in the original box.",
+    "customer_email": "priya@example.com",
+    "order_id": "B200"
+  },
+  {
+    "id": 3,
+    "subject": "UNACCEPTABLE - item arrived broken",
+    "body": "I have been waiting weeks for my water bottle and when it finally showed up it was cracked down the side. This is the third time you've let me down. I want this fixed NOW or I'm disputing the charge with my bank.",
+    "customer_email": "sam@example.com",
+    "order_id": "C301"
+  },
+  {
+    "id": 4,
+    "subject": "Can't log in to my account",
+    "body": "I've tried my password five times and now it says my account is locked. I clicked 'forgot password' but the reset email never arrives. Please help, I need to check an order.",
+    "customer_email": "sam@example.com",
+    "order_id": null
+  },
+  {
+    "id": 5,
+    "subject": "Refund request for monitor stand",
+    "body": "Hello, I bought a monitor stand a while back and it doesn't fit my desk. Is it possible to get a refund?",
+    "customer_email": "sam@example.com",
+    "order_id": "D400"
+  },
+  {
+    "id": 6,
+    "subject": "Order status check",
+    "body": "Hi, I placed an order and want to know its status. The order number I have is Z999.",
+    "customer_email": "jordan@example.com",
+    "order_id": "Z999"
+  },
+  {
+    "id": 7,
+    "subject": "Please cancel my USB-C cable order",
+    "body": "I ordered a USB-C cable by mistake along with my headphones. Can you cancel just the cable order before it ships?",
+    "customer_email": "aaditya@example.com",
+    "order_id": "A124"
+  },
+  {
+    "id": 8,
+    "subject": "Backpack never showed up",
+    "body": "Tracking says my backpack was out for delivery on the 8th but nothing arrived and nobody left a note. It's been two days. What's going on?",
+    "customer_email": "sam@example.com",
+    "order_id": "C300"
+  },
+  {
+    "id": 9,
+    "subject": "Wrong item in the box",
+    "body": "I ordered a desk lamp but when I opened the package there was a phone stand inside instead. Please send me the right item or refund me.",
+    "customer_email": "priya@example.com",
+    "order_id": "B201"
+  },
+  {
+    "id": 10,
+    "subject": "What is your return policy?",
+    "body": "Before I buy something, can you tell me how long I have to return an item and how the refund works?",
+    "customer_email": "newshopper@example.com",
+    "order_id": null
+  },
+  {
+    "id": 11,
+    "subject": "Delayed order - still waiting",
+    "body": "My water bottle order was supposed to be here already and the site now says it's delayed until the 18th. That's way too long for a bottle. Is there anything you can do?",
+    "customer_email": "sam@example.com",
+    "order_id": "C301"
+  },
+  {
+    "id": 12,
+    "subject": "Gold member question about upgrades",
+    "body": "I've been a loyal customer for a long time and I'm wondering whether my gold status gets me anything on returns, since I'm thinking about sending back my keyboard.",
+    "customer_email": "priya@example.com",
+    "order_id": "B200"
+  },
+  {
+    "id": 13,
+    "subject": "help",
+    "body": "it's not working",
+    "customer_email": "alex@example.com",
+    "order_id": null
+  },
+  {
+    "id": 14,
+    "subject": "Charged for a cancelled order?",
+    "body": "I cancelled my desk lamp order but I still see a pending charge of $34 on my card. Can you confirm it was cancelled and that I won't be billed?",
+    "customer_email": "priya@example.com",
+    "order_id": "B201"
+  },
+  {
+    "id": 15,
+    "subject": "Thanks!",
+    "body": "Just wanted to say the headphones arrived and sound great. Thanks for the quick delivery!",
+    "customer_email": "aaditya@example.com",
+    "order_id": "A123"
+  },
+  {
+    "id": 16,
+    "subject": "Do you price match?",
+    "body": "I found the same mechanical keyboard $30 cheaper at another store. Do you price match, and if so how do I claim it?",
+    "customer_email": "jordan@example.com",
+    "order_id": null
+  },
+  {
+    "id": 17,
+    "subject": "Warranty on headphones",
+    "body": "Do the wireless headphones come with a 2-year warranty, and how do I make a claim if they stop working?",
+    "customer_email": "alex@example.com",
+    "order_id": null
+  }
+]

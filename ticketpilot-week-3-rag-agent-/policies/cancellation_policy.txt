@@ -1,0 +1,10 @@
+Cancellation Policy
+
+Cancelling an order
+Orders with the status Processing can be cancelled free of charge at any time before they ship. Once an order has the status Shipped it can no longer be cancelled. The customer can return it after delivery under the refund policy instead.
+
+Refunds for cancelled orders
+A cancelled order is refunded in full to the original payment method. Card charges are released within 3 to 5 business days. A pending charge on a card for a cancelled order is only an authorization hold and is not collected.
+
+Cancelling one item
+A single item can be cancelled from an order that contains several items, as long as that item has not shipped yet. The other items in the order are not affected.

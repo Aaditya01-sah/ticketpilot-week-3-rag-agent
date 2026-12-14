@@ -1,0 +1,10 @@
+Account and Login Policy
+
+Password resets
+Customers can reset a password on the account reset page by entering their email address. The reset email arrives within 10 minutes. Ask the customer to check the spam folder before requesting another one.
+
+Account lockouts
+After 5 failed login attempts an account is locked for 30 minutes. The lock lifts automatically. Support agents cannot unlock an account early and cannot reset a password on behalf of a customer.
+
+Security
+Support never asks customers for their password or full card number.
